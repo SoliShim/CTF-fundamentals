@@ -1,0 +1,43 @@
+<!-- 1번 방법 URL 경로 매개변수
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>URL Path Parameter Example</title>
+</head>
+<body>
+  <h1>URL Path Parameter Example</h1>
+  <h2>Hello, {{ name }}!</h2>
+</body>
+</html> -->
+
+
+<!-- 2번 방식       URL 쿼리 매개변수를 통한 입력 처리
+<!DOCTYPE html>
+<html>
+<head>
+  <title>URL Query Parameter Example</title>
+</head>
+<body>
+  <h1>URL Query Parameter Example</h1>
+  <h2>Hello, {{ name }}!</h2>
+</body>
+</html> -->
+
+
+<!-- 3번 방식        <form> 태그를 통한 POST 데이터 입력 처리 -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Exercise</title>
+</head>
+<body>
+  <h1>Form Exercise</h1>
+  <form action="/submit" method="post">
+    Name:
+    <input type="text" id="username" name="username">
+    <button>Submit</button>
+  </form>
+</body>
+</html>

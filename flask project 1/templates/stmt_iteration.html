@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Iteration Statement Usage</title>
+</head>
+<body>
+  <h1>Iteration Statement Usage</h1>
+  <h2>Fruit List</h2>
+  <ul>
+    {% for element in l %}  
+    <!-- l을 for 문으로 순회하면서 l에 담긴 과일 이름 문자열들을 출력합니다. -->
+      <li>{{ element }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
